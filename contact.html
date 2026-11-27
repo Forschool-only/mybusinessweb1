@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHEEMIE'S GLAM | Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="header-logo">GLOWMUSE</div>
+    <nav>
+        <a href="Torallbabusinessweb.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="cart.html">Cart</a>
+        <a href="checkout.html">Check Out</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <a href="login.html" class="login-btn">Logout</a>
+</header>
+
+<main>
+    <section class="page-title">
+        <p class="small-title">WE ARE HERE TO HELP</p>
+        <h1>Contact Us</h1>
+    </section>
+
+    <div class="contact-grid">
+        <div class="contact-card">
+            <h2>Get in Touch</h2>
+            <p><strong>Email:</strong> SHEEMIE'S GLAM@gmail.com</p>
+            <p><strong>Phone:</strong> 09971548961</p>
+            <p><strong>Location:</strong> Zamboanga City, Philippines</p>
+        </div>
+
+        
+<div class="contact-card">
+    <h2>Send a Message</h2>
+
+    <form action="#feedback" method="get">
+        <input type="text" name="name"
+               placeholder="Your Name" required>
+
+        <input type="email" name="email"
+               placeholder="Your Email" required>
+
+        <textarea name="message"
+                  placeholder="Your message..."
+                  required></textarea>
+
+        <button type="submit" class="button">
+            Send Message
+        </button>
+    </form>
+</div>
+
+
+<!-- Main Feedback Dialog -->
+<div id="feedback" class="dialog-overlay">
+    <div class="dialog-box">
+        <h2>Message Submitted</h2>
+        <p>
+            Thank you for contacting SHEEMIE'S GLAM!
+            Are you satisfied with our products?
+        </p>
+
+        <div class="dialog-buttons">
+            <a href="#yesFeedback" class="yes-btn">Yes</a>
+            <a href="#noFeedback" class="no-btn">Not yet</a>
+            <a href="#" class="close-btn">Close</a>
+        </div>
+    </div>
+</div>
+
+<!-- Yes Response -->
+<div id="yesFeedback" class="dialog-overlay">
+    <div class="dialog-box">
+        <h2>Thank You! </h2>
+        <p>
+            We're happy that you're satisfied with our products!
+            Thank you for choosing SHEEMIE'S GLAM.
+        </p>
+
+        <div class="dialog-buttons">
+            <a href="#" class="close-btn">Close</a>
+        </div>
+    </div>
+</div>
+
+<!-- Not Yet Response -->
+<div id="noFeedback" class="dialog-overlay">
+    <div class="dialog-box">
+        <h2>We Appreciate Your Feedback</h2>
+        <p>
+            We're sorry we haven't met your expectations.
+            Your feedback helps us improve our products
+            and services.
+        </p>
+
+        <div class="dialog-buttons">
+            <a href="#feedback" class="no-btn">Back</a>
+            <a href="#" class="close-btn">Close</a>
+        </div>
+    </div>
+</div>

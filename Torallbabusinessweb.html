@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SHEEMIE'S GLAM| Home</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="header-logo">SHEEMIE'S GLAM</div>
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="cart.html">Cart</a>
+        <a href="checkout.html">Check Out</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <a href="login.html" class="login-btn">Logout</a>
+</header>
+
+<main>
+<section class="hero">
+    <div class="hero-text">
+        <p class="small-title">BEAUTY • CONFIDENCE • GLOW</p>
+        <h1>Make Your Beauty <span>Bloom</span></h1>
+        <p>Discover makeup essentials made for your everyday glow.</p>
+        <a href="shop.html" class="button">Shop Now</a>
+    </div>
+
+
+    <div class="hero-logo-box">
+        <img src="2.jpeg" alt="Business Logo">
+    </div>
+</section>
+
+<section class="section">
+<h2>Featured Makeup</h2>
+<div class="product-grid">
+    <div class="product-card">
+        
+        <div class="image-box"><img src="1.jpeg" alt="Makeup Product 1"></div>
+        <h3>Highlighter</h3><p></p><strong>170</strong>
+    </div>
+    <div class="product-card">
+        
+        <div class="image-box"><img src="3.jpeg" alt="Makeup Product 2"></div>
+        <h3>Eyebrow pencil</h3><p></p><strong>₱100</strong>
+    </div>
+    <div class="product-card">
+        
+        <div class="image-box"><img src="4.jpeg" alt="Makeup Product 3"></div>
+        <h3>Power foundation</h3><p></p><strong>₱350</strong>
+    </div>
+    <div class="product-card">
+        
+        <div class="image-box"><img src="5.jpeg" alt="Makeup Product 4"></div>
+        <h3>Contour</h3><p></p><strong>₱320</strong>
+    </div>
+</div>
+</section>
+
+<div class="pager">
+<a href="Torallbabusinessweb.html" class="page-button">Previous</a><span>1</span>
+<a href="shop.html" class="page-button">Next</a>
+</div>
+
+<section class="media-section">
+<h2>Make up video</h2>
+<div class="video-box"> <video controls autoplay loop> <source src="makeup.mp4"> </video></div>
+</section>
+
+<section class="section">
+<h2>Customer Comments</h2>
+<div class="comment-box" id="commentArea">
+    <textarea id="commentText" placeholder="Write your comment here..."></textarea>
+    <a href="#" onclick="submitCommentNotice(); return false;" class="button">Submit Comment</a>
+</div>
+<div id="successMessage" class="success-message">
+    <p>Submitted! Thank you for your comment.</p>
+</div>
+
+<script>
+function submitCommentNotice() {
+    const commentInput = document.getElementById('commentText').value;
+    if (commentInput.trim() === "") {
+        alert("Please write a comment first!");
+        return;
+    }
+    document.getElementById('commentArea').style.display = 'none';
+    document.getElementById('successMessage').style.display = 'block';
+}
+</script>
+</section>
+</main>
+
+<footer><p>© 2026 GSHEEMIE'S GLAM. All Rights Reserved.</p></footer>
+</body>
+</html>
